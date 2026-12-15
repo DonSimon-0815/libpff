@@ -4,7 +4,7 @@
     /// High-level abstraction of a PST file.
     /// Implementations should wrap the native backend and provide safe, managed access.
     /// </summary>
-    public interface IFile : IDisposable
+    public interface IStore : IDisposable
     {
         /// <summary>
         /// The path used to open the file (if known).

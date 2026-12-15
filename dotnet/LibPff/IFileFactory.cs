@@ -7,9 +7,9 @@ namespace LibPff
     public interface IFileFactory
     {
         /// <summary>
-        /// Open the PST file at <paramref name="path"/> and return an implementation of <see cref="IFile"/>.
+        /// Open the PST file at <paramref name="path"/> and return an implementation of <see cref="IStore"/>.
         /// Caller owns and must dispose the returned IFile.
         /// </summary>
-        IFile Open(string path);
+        IStore Open(string path);
     }
 }

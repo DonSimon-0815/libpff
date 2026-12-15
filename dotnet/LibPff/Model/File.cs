@@ -4,7 +4,7 @@ using System.Text;
 
 namespace LibPff.Model
 {
-    internal class File : IFile
+    internal class File : IStore
     {
         private readonly FileHandle Handle;
         private readonly INativeAdapter Native;

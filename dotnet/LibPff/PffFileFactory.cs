@@ -9,10 +9,10 @@ namespace LibPff
     public class PffFileFactory
     {
         /// <summary>
-        /// Open the PST file at <paramref name="path"/> and return an implementation of <see cref="IFile"/>.
+        /// Open the PST file at <paramref name="path"/> and return an implementation of <see cref="IStore"/>.
         /// Caller owns and must dispose the returned IFile.
         /// </summary>
-        public static IFile Create(string path)
+        public static IStore Create(string path)
         {
             return new Model.File(path);
         }

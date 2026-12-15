@@ -18,17 +18,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="..\..\msvscpp\Release\*.dll"
-          Pack="true"
-          PackagePath="runtimes/win-x86/native/">
+    <None Include="..\..\msvscpp\Release\*.dll" Pack="true" PackagePath="runtimes/win-x86/native/">
       <Link>runtimes/win-x86/native/%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       <CopyToPublishDirectory>Always</CopyToPublishDirectory>
     </None>
     
-    <None Include="..\..\msvscpp\x64\Release\*.dll"
-          Pack="true"
-          PackagePath="runtimes/win-x64/native/">
+    <None Include="..\..\msvscpp\x64\Release\*.dll" Pack="true" PackagePath="runtimes/win-x64/native/">
       <Link>runtimes/win-x64/native/%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       <CopyToPublishDirectory>Always</CopyToPublishDirectory>
